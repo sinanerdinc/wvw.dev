@@ -711,8 +711,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4122,
-      "forks": 667,
+      "stars": 4123,
+      "forks": 668,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/awesome-openclaw-agents.jpg"
     },
     {
@@ -1733,8 +1733,8 @@
       "_store": "Mustafa Ergisi",
       "_storeUrl": "",
       "developer": "Mustafa Ergisi",
-      "stars": 4122,
-      "forks": 667,
+      "stars": 4123,
+      "forks": 668,
       "_generatedIcon": "https://raw.githubusercontent.com/f/wvw.dev/master/assets/icons/crewclaw.jpg"
     },
     {
@@ -1824,7 +1824,7 @@
       "homepage": null,
       "language": "Swift",
       "stars": 82,
-      "forks": 9,
+      "forks": 10,
       "brew": "brew install f/tap/deeper",
       "downloadUrl": "https://github.com/f/deeper/releases/latest",
       "requirements": "macOS 26 Tahoe or later, Beeper Desktop",
@@ -17062,7 +17062,7 @@
       "github": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "language": "TypeScript",
-      "stars": 180704,
+      "stars": 180728,
       "forks": 22905,
       "requirements": "Any modern browser",
       "features": [
@@ -17106,7 +17106,7 @@
       "homepage": "https://prompts.chat/book",
       "buyUrl": "https://donate.stripe.com/aFa8wO4NF2S96jDfn4dMI09",
       "language": "TypeScript",
-      "stars": 180704,
+      "stars": 180728,
       "forks": 22905,
       "requirements": "Any modern browser",
       "features": [
